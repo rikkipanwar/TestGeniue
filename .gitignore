@@ -1,0 +1,9 @@
+node_modules
+.next
+dist
+out
+artifacts
+.state
+coverage
+*.log
+generated-project
